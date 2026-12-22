@@ -6,15 +6,15 @@ osu!StreamDeck can bundle the official **tosu** Windows runtime as a separately 
 
 - Project: **tosu**
 - Upstream repository: https://github.com/tosuapp/tosu
-- Pinned integration release: **v4.25.1**
-- Exact corresponding source tag: https://github.com/tosuapp/tosu/tree/v4.25.1
-- Official release: https://github.com/tosuapp/tosu/releases/tag/v4.25.1
+- Pinned integration release: **v4.26.0**
+- Exact corresponding source tag: https://github.com/tosuapp/tosu/tree/v4.26.0
+- Official release: https://github.com/tosuapp/tosu/releases/tag/v4.26.0
 - License: **GNU Lesser General Public License v3.0 (LGPL-3.0)**
 - Upstream copyright notice: Copyright (C) 2023-2026 Mikhail Babynichev <https://kotrik.ru/>
 
 ValoCookie does **not** claim authorship of tosu. The osu!StreamDeck release build downloads the official pinned Windows runtime, verifies the expected SHA-256, keeps it as a separately executed program, and communicates with it through the local WebSocket/JSON API on `127.0.0.1:24050`.
 
-The relevant license texts are kept in the public repository under `THIRD_PARTY_LICENSES/`. Keep this notice, those license texts, and the exact source link above with any release that contains the tosu runtime.
+The [LGPL text](THIRD_PARTY_LICENSES/tosu-LGPL-3.0-v4.25.1.txt) also applies to v4.26.0. The bundled license text is unchanged. Keep this notice, those license texts, and the exact source link above with any release that contains the tosu runtime.
 
 ### ValoCookie integration code
 

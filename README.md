@@ -1,6 +1,6 @@
 # osu!StreamDeck
 
-**osu!StreamDeck is the current name of the app formerly published as osu!Requests.** If Microsoft still shows osu!Requests, that is the old listing for this same app — not a separate project.
+osu!StreamDeck used to be called osu!Requests. you might still see the old name on Microsoft.
 
 this started as a Twitch beatmap request manager and then i kept adding shit to it.
 
@@ -10,11 +10,7 @@ if you want the pre-stream app too: [StreamFlight](https://github.com/ValoCookie
 
 ## latest release
 
-<!-- AUTO_VERSION_START -->
-**Version 4.7.2 is currently available.**
-<!-- AUTO_VERSION_END -->
-
-[download / releases](https://github.com/ValoCookie/osuStreamDeck/releases)
+[Download osu!StreamDeck for Windows](https://github.com/ValoCookie/osuStreamDeck/releases/latest/download/osuStreamDeck.exe) · [What changed](https://github.com/ValoCookie/osuStreamDeck/releases/latest)
 
 ## what it does
 
@@ -51,7 +47,7 @@ osu!StreamDeck can use a packaged official tosu runtime for live map and gamepla
 
 the tosu part is still its own project and is licensed under LGPL-3.0. i dont claim any of that code as mine.
 
-the build currently pins **tosu v4.25.1**. the exact source/license info is in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+the build currently pins **tosu v4.26.0**. the exact source/license info is in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 ### updates
 
@@ -73,17 +69,11 @@ osu!StreamDeck uses Twitch and osu! OAuth for the account connections the app ne
 
 Patreon linking is optional and only used for supporter verification. sensitive tokens and server-side secrets are left out of diagnostic exports.
 
-## project status
-
-<!-- AUTO_STATUS_START -->
-The latest public release is **v4.7.2**.
-<!-- AUTO_STATUS_END -->
-
-still being worked on. bug reports and feedback are very welcome.
-
 ## bug reports
 
-use the **BUG REPORT** button inside osu!StreamDeck or open a GitHub Issue.
+use the **BUG REPORT** button inside osu!StreamDeck or [open a GitHub issue](https://github.com/ValoCookie/osuStreamDeck/issues).
+
+[Support](https://valocookie.github.io/osustreamdeck/support/) · [Privacy](https://valocookie.github.io/osustreamdeck/privacy/)
 
 please dont post Twitch tokens, relay tokens or passwords in the report. i do not need those to debug your issue.
 
